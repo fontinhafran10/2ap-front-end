@@ -1,0 +1,12 @@
+body {
+    margin:0;
+    padding:0;
+    background-color:blueviolet;
+
+}
+
+header{
+    width:100%;
+    heigth:15vh;
+    background-color: fuchsia;
+}
